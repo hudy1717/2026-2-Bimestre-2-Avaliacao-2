@@ -95,7 +95,11 @@ Com sete chegadas concorrentes e uma cadeira de espera, a simulação registrou 
 
 ## Docker e limitações gerais
 
-O Dockerfile compila o mesmo projeto e usa a demonstração completa como comando padrão. A construção permite fixar a combinação de Elixir e OTP. A tag oficial `elixir:1.19.7-otp-27` foi verificada no Docker Hub. O motor Linux do Docker Desktop local falhou ao iniciar com `HCS_E_HYPERV_NOT_INSTALLED`, indicando virtualização indisponível ao WSL2. Por isso a construção e as execuções em contêiner ficaram pendentes. Os comandos constam no [guia da solução](SOLUCAO.md). [Imagem oficial do Elixir](https://hub.docker.com/_/elixir)
+Em 14/12/2026, após a reativação do Hyper-V, `docker info` confirmou o motor Docker 29.9.3 em execução no contexto `desktop-linux`, com Linux x86_64 no WSL2. O Dockerfile construiu a imagem `atividade-so-22` para `linux/amd64` com a base oficial `elixir:1.19.7-otp-27`. A compilação com `mix compile --warnings-as-errors` passou durante o build. [Imagem oficial do Elixir](https://hub.docker.com/_/elixir)
+
+O comando padrão da imagem e os quatro comandos individuais terminaram com sucesso. Em ambas as modalidades, os cinco filósofos completaram três refeições cada, o buffer entregou 12 itens, os escritores chegaram ao valor final 6 e a barbearia registrou 4 atendimentos e 3 rejeições.
+
+`docker run --rm atividade-so-22 mix test` executou a suíte ExUnit completa no contêiner com Elixir 1.19.7 e Erlang/OTP 27. O resultado foi de **15 testes e zero falhas** (semente 910678). Os comandos constam no [guia da solução](SOLUCAO.md).
 
 Fila FIFO disciplina os pedidos que já chegaram. A garantia de progresso pressupõe que os processos ativos sejam escalonados e terminem suas operações. Chamadas pendentes e concessões são mantidas em memória. Os módulos dos filósofos e de leitores e escritores pressupõem que o titular libere o recurso no protocolo de execução. Um encerramento anormal de um cliente externo após a concessão exigiria monitoramento e recuperação próprios. As simulações não substituem um protocolo durável ou tolerante a falhas.
 

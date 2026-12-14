@@ -86,7 +86,7 @@ Os testes verificam as interações dos cenários executados e têm limites de t
 
 ### Por que Docker?
 
-O Dockerfile descreve um ambiente reproduzível com Elixir e OTP compatíveis. A mesma imagem permite executar as demonstrações ou os testes. O motor Docker local falhou ao iniciar e a execução verificada usou Mix diretamente no Windows.
+O Dockerfile descreve um ambiente reproduzível com Elixir e OTP compatíveis. No Docker Desktop, a imagem executou os quatro problemas em conjunto e individualmente. A suíte ExUnit também foi executada no contêiner e passou com 15 testes e zero falhas.
 
 ## Fechamento
 

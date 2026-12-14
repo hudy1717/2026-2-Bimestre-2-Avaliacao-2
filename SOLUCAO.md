@@ -31,6 +31,7 @@ Barbeiro.executar(cadeiras: 1, clientes: 7)
 O Dockerfile usa a imagem oficial `elixir:1.19.7-otp-27`, compila o projeto durante a construção e executa a demonstração completa por padrão.
 
 ```sh
+docker info
 docker build -t atividade-so-22 .
 docker run --rm atividade-so-22
 docker run --rm atividade-so-22 mix demonstrar todos
@@ -41,7 +42,7 @@ docker run --rm atividade-so-22 mix demonstrar barbeiro
 docker run --rm atividade-so-22 mix test
 ```
 
-O motor Linux do Docker Desktop não iniciou no ambiente de entrega. Consulte os detalhes e as validações locais no [relatório](RELATORIO.md).
+O build, a demonstração completa e os quatro comandos individuais foram validados no Docker Desktop em `linux/amd64`. A execução do ExUnit no contêiner concluiu **15 testes com zero falhas**. Os resultados das demonstrações estão no [relatório](RELATORIO.md).
 
 ## Arquivos de estudo
 
