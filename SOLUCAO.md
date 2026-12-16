@@ -49,5 +49,4 @@ O build, a demonstração completa e os quatro comandos individuais foram valida
 - [Visão geral e equipe](README.md)
 - [Enunciado original da atividade](ENUNCIADO.md)
 - [Relatório de implementação e declaração de IA](RELATORIO.md)
-- [Roteiro de apresentação](APRESENTACAO.md)
 - [Gravação das demonstrações](VIDEOS.md)

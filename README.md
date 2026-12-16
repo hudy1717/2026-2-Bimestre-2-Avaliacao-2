@@ -46,6 +46,5 @@ A suíte ExUnit passou com **15 testes e zero falhas** tanto com Mix no Windows 
 
 - [Relatório de implementação e declaração de uso de IA](RELATORIO.md)
 - [Guia da solução e comandos por cenário](SOLUCAO.md)
-- [Roteiro da apresentação](APRESENTACAO.md)
 - [Comandos para gravar as demonstrações](VIDEOS.md)
 - [Enunciado oficial do professor](https://github.com/sistemas-operacionais/2026-2-Bimestre-2-Avaliacao-2) · [Cópia do enunciado original](ENUNCIADO.md)
