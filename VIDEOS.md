@@ -7,7 +7,7 @@ docker info
 docker build -t atividade-so-22 .
 ```
 
-Em cada gravação, deixe visíveis o comando no terminal, as mensagens que ilustram a regra do cenário e o resultado final. Rode um comando por vídeo. A publicação será manual, em uma playlist não listada do YouTube.
+Em cada gravação, deixe visíveis o comando no terminal, as mensagens que ilustram a regra do cenário e o resultado final. Rode um comando por vídeo. [Playlist publicada no YouTube](https://www.youtube.com/playlist?list=PLC32Ja9Hl1OY).
 
 ## 1. Jantar dos filósofos
 

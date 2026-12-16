@@ -42,6 +42,16 @@ Para rodar um cenário sozinho, acrescente `filosofos`, `produtor-consumidor`, `
 
 A suíte ExUnit passou com **15 testes e zero falhas** tanto com Mix no Windows quanto no contêiner Linux. As quatro demonstrações também foram executadas em conjunto e individualmente no Docker.
 
+## Vídeos de demonstração
+
+Duração total aproximada de **1 minuto e 51 segundos**. [Assistir à playlist no YouTube](https://www.youtube.com/playlist?list=PLC32Ja9Hl1OY)
+
+1. Jantar dos Filósofos.
+2. Produtor e Consumidor.
+3. Leitor e Escritor.
+4. Barbeiro Dorminhoco.
+5. Testes Automatizados — ExUnit e Docker.
+
 ## Documentação
 
 - [Relatório de implementação e declaração de uso de IA](RELATORIO.md)
